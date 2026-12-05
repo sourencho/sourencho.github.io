@@ -125,6 +125,7 @@ List of favorites in no particular order.
 - Serial
 - STown
 - The Secret Lives of Games
+- Rough Translation
 
 
 ### Food
