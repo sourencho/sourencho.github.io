@@ -120,6 +120,13 @@ List of favorites in no particular order.
 - Common Side effects
 - Marvelous Mrs Maisel
 
+### Podcasts
+- Radiolab
+- Serial
+- STown
+- The Secret Lives of Games
+
+
 ### Food
 - Տուն, Yerevan
 - Pujol, Mexico City
